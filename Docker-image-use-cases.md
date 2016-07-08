@@ -15,7 +15,7 @@ When dependencies are specified in a pip requirements file `requirements.txt`, w
    RUN pip install -r /user/requirements.txt
    ```
 
-### Useful images
+### Useful images on Docker Hub
 
 * [ubuntu:14.04](https://hub.docker.com/_/ubuntu/): less than 200MB, which is a good place to start
 
