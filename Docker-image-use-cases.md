@@ -27,8 +27,8 @@ When dependencies are specified in a pip requirements file `requirements.txt`, w
 
 ### References
 
-[Dockerfile references](https://docs.docker.com/engine/reference/builder/).
+* [Dockerfile references](https://docs.docker.com/engine/reference/builder/)
 
-[Installing TensorFlow](https://www.tensorflow.org/versions/r0.9/get_started/os_setup.html#pip-installation).
+* [Installing TensorFlow](https://www.tensorflow.org/versions/r0.9/get_started/os_setup.html#pip-installation)
 
 
