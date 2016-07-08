@@ -17,7 +17,7 @@ When dependencies are specified in a pip requirements file `requirements.txt`, w
 
 ### Useful images
 
-* ubuntu:14.04: less than 200MB, which is a good place to start
+* [ubuntu:14.04](https://hub.docker.com/_/ubuntu/): less than 200MB, which is a good place to start
 
 * [codalab/ubuntu:1.9](https://hub.docker.com/r/codalab/ubuntu/): Java 1.8, Python 2.7, Anaconda 2.1 etc. are installed. But it is around 5GB
 
