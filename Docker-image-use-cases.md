@@ -5,7 +5,7 @@ It is straightforward to use package managers by running commands in the Dockerf
    RUN pip install --upgrade numpy
    ```
 
-When dependencies are specified in a pip requirements file `requirements.txt`, we can add it to docker with the command `ADD <src>... <dest>`. Assuming that `requirements.txt` is in the same directory as our Dockerfile, we can run `docker build -t humblepeople/piprequirements:1.0 .` to install everything specified in `requirements.txt`:
+When dependencies are specified in a pip requirements file `requirements.txt`, we can add it to docker with the command `ADD <src>... <dest>`. Assuming that `requirements.txt` is in the same directory as the following Dockerfile, we can run `docker build -t humblepeople/piprequirements:1.0 .` to install everything specified in `requirements.txt`:
    ```
    FROM ubuntu:14.04
    MAINTAINER humble person
@@ -15,7 +15,6 @@ When dependencies are specified in a pip requirements file `requirements.txt`, w
    RUN pip install -r /user/requirements.txt
    ```
 
-
 ### Useful images
 
 * ubuntu:14.04: less than 200MB, which is a good place to start
@@ -24,6 +23,7 @@ When dependencies are specified in a pip requirements file `requirements.txt`, w
 
 * [tensorflow](https://hub.docker.com/r/tensorflow/tensorflow/): the official tensorflow image
 
+* [ipython notebook](https://hub.docker.com/r/ipython/notebook): Docker image to run IPython notebook.
 
 ### References
 
