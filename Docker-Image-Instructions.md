@@ -69,6 +69,17 @@ Detailed instructions for building images are available on the Docker website [h
 
 12. Make your Dockerfile available when your share your worksheets. Either upload it to your worksheet, add a link to it from the worksheet, or set up [automated builds](https://docs.docker.com/docker-hub/builds/).
 
+### Common use cases
+#### Installing packages
+It is straightforward to install other packages via the Dockerfile
+   ```
+   RUN pip install --upgrade numpy
+   ```
+One common use case is that dependencies are specified in a pip requirement file `requirements.txt`.
+   ```
+
+More references on Docker files can be found [here](https://docs.docker.com/engine/reference/builder/).
+
 ### Using GPUs with CUDA
 
 [worksheets.codalab.org](https://worksheets.codalab.org) doesn't have any
