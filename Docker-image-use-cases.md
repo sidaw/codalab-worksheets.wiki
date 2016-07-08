@@ -1,15 +1,29 @@
-### Common use cases
 #### Installing packages
 
-It is straightforward to use package managers by running commands in the Dockerfile
+It is straightforward to use package managers by running commands in the Dockerfile. We use pip as an example:
    ```
    RUN pip install --upgrade numpy
    ```
-One common use case is that dependencies are specified in a pip requirements file `requirements.txt`, which we can add to docker with the command `ADD <src>... <dest>`
+
+When dependencies are specified in a pip requirements file `requirements.txt`, we can add it to docker with the command `ADD <src>... <dest>`. Assuming that `requirements.txt` is in the same directory as our Dockerfile, we can run `docker build -t humblepeople/piprequirements:1.0 .` to install everything specified in `requirements.txt`:
    ```
+   FROM ubuntu:14.04
+   MAINTAINER humble person
+   RUN apt-get -y update
+   RUN apt-get -y install python-pip python-dev build-essential 
    ADD ./requirements.txt /user/requirements.txt
    RUN pip install -r /user/requirements.txt
    ```
+
+
+### Useful images
+
+* ubuntu:14.04: less than 200MB, which is a good place to start
+
+* [codalab/ubuntu:1.9](https://hub.docker.com/r/codalab/ubuntu/): Java 1.8, Python 2.7, Anaconda 2.1 etc. are installed. But it is around 5GB
+
+* [tensorflow](https://hub.docker.com/r/tensorflow/tensorflow/): the official tensorflow image
+
 
 ### References
 
@@ -17,8 +31,4 @@ One common use case is that dependencies are specified in a pip requirements fil
 
 [Installing TensorFlow](https://www.tensorflow.org/versions/r0.9/get_started/os_setup.html#pip-installation).
 
-#### Useful images
 
-* ubuntu:14.04: less than 200MB, which makes it a good place to start
-* [codalab/ubuntu:1.9](https://hub.docker.com/r/codalab/ubuntu/): Java 1.8, Python 2.7, Anaconda 2.1 etc. are installed. But it is around 5GB
-* [tensorflow](https://hub.docker.com/r/tensorflow/tensorflow/): official tensorflow image
