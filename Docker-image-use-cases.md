@@ -1,4 +1,4 @@
-#### Installing packages
+### Installing packages
 
 Given a working internet connection, it is straightforward to use package managers by running commands in the Dockerfile. We use pip as an example:
    ```
