@@ -5,7 +5,9 @@ Given a working internet connection, it is straightforward to use package manage
    RUN pip install --upgrade numpy
    ```
 
-When dependencies are specified in a pip requirements file `requirements.txt`, we can add it to docker with the command `ADD <src>... <dest>`. Assuming that `requirements.txt` is in the same directory as the following Dockerfile, we can run `docker build -t humblepeople/piprequirements:1.0 .` to install everything specified in `requirements.txt`:
+When dependencies are specified in a pip requirements file `requirements.txt`, we can add it to docker with the command `ADD <src>... <dest>`. Assuming that `requirements.txt` is in the same directory as the following Dockerfile, we can run 
+   ```docker build -t humblepeople/piprequirements:1.0 .```
+to install everything specified in `requirements.txt`:
    ```
    FROM ubuntu:14.04
    MAINTAINER humble person
